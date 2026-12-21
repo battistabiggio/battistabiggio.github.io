@@ -79,10 +79,8 @@ _Society Memberships_
 
 _Organizer/Chair of Programme/Technical Committees, Conferences and Workshops (2023-2027)_
 - 2026, 2027: Area Chair Int'l Conf. Learning Representations (ICLR)
-- 2026: Area Chair 40th Conf. Neural Information Processing Systems (NeurIPS)
-- 2025: Area Chair 39th Conf. Neural Information Processing Systems (NeurIPS)
+- 2023-2026: Area Chair Conf. Neural Information Processing Systems (NeurIPS)
 - 2025: Area Chair 46th IEEE Symp. Security & Privacy (SP)
-- 2023, 2024: Area chair for NeurIPS.
 - 2023: Track chair for Adversarial Machine Learning, Int'l Conf. Machine Learning and Cybernetics (ICMLC), Adelaide, Australia.
 
 _Editorial Boards_
