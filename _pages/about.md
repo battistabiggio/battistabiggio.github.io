@@ -17,6 +17,11 @@ research field.
 I am a research co-director at [sAIferLab](https://www.saiferlab.ai/people/battistabiggio), leading research efforts in AI Security.
 For our recent research activities in that space, see: [https://www.saiferlab.ai/ai-security](https://www.saiferlab.ai/ai-security).
 
+My work spans three areas, summarized with selected papers on the [Research](/research/) page:
+- [Attacks on machine learning and generative AI](/research/#attacks-on-machine-learning-and-generative-ai): evasion, poisoning and backdoors; jailbreaks and mechanistic interpretability of large language models
+- [Robustness evaluation and defenses](/research/#robustness-evaluation-and-defenses): benchmarks, robust learning, out-of-distribution detection and continual learning
+- [AI security in the real world](/research/#ai-security-in-the-real-world): malware, web security and industrial practice
+
 **Positions held**
 - 2024-present: Full Professor, University of Cagliari, Italy
 - 2022-2024: Associate Professor, University of Cagliari, Italy

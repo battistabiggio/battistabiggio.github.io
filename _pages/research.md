@@ -5,11 +5,13 @@ permalink: /research/
 author_profile: true
 ---
 
-My research is on the security of machine learning and AI: how learning systems fail under attack, how to test them properly, and how to make them more robust. This page summarizes it in four areas, with a few representative papers for each. The complete list is on the [Publications](/publications/) page.
+My research is on the security of machine learning and AI: how learning systems fail under attack, how to test them properly, and how to make them more robust. This page summarizes it in three areas, with a few representative papers for each. The complete list is on the [Publications](/publications/) page.
 
-## Attacks on machine learning
+## Attacks on machine learning and generative AI
 
 We formalized attacks on machine-learning models as optimization problems, and demonstrated gradient-based attacks both at test time (evasion) and at training time (poisoning), before adversarial examples were discovered in deep networks. Since then, we have studied why attacks transfer from one model to another, designed fast minimum-norm attacks to find the smallest perturbation that fools a model, and extended poisoning to feature selection, regression, clustering, deep networks and backdoors.
+
+The same view now applies to large language models and generative AI. Building on mechanistic interpretability, we study how refusal is encoded in the internal representations of safety-aligned language models, and show that suppressing it amounts to an evasion attack in the model's latent space. This leads to jailbreaks that bypass safety mechanisms, and to related work on tokenizers, vision-language and audio-language models, and detectors of AI-generated images.
 
 **Evasion and adversarial examples:**
 [ECML-PKDD 2013](https://arxiv.org/pdf/1708.06131) (evasion attacks at test time) ·
@@ -26,9 +28,16 @@ We formalized attacks on machine-learning models as optimization problems, and d
 [ACM Computing Surveys 2023](https://doi.org/10.1145/3585385) (Wild Patterns Reloaded) ·
 [IEEE Computer 2024](https://doi.org/10.1109/MC.2023.3299572) (are we there yet?)
 
+**Large language models and generative AI:**
+[AAAI 2026](https://doi.org/10.1609/aaai.v40i39.40551) (multi-directional refusal suppression) ·
+[NeurIPS 2026](https://arxiv.org/abs/2605.21706) (latent-space attacks for refusal evasion) ·
+[ICLR 2027](https://openreview.net/forum?id=ubGoqn6MUd) (differentially private BPE tokenizers) ·
+[arXiv 2025](https://arxiv.org/abs/2510.08604) (LatentBreak) ·
+[CVIU 2027](https://doi.org/10.1016/j.cviu.2026.105002) (RAID)
+
 ## Robustness evaluation and defenses
 
-Many robustness claims do not hold because the attack used to test the model silently failed. We work on making evaluations reliable, with indicators that detect when an attack is failing, benchmarks that compare attacks fairly, and open-source libraries to run them. On the defense side, we study models that reject anomalous inputs, training procedures that keep robustness when a model is updated, and reliability beyond attacks: continual learning, out-of-distribution detection and uncertainty quantification.
+Many robustness claims do not hold because the attack used to test the model silently failed. We work on making evaluations reliable, with indicators that detect when an attack is failing, benchmarks that compare attacks fairly, and open-source libraries to run them. On the defense side, we study models that reject anomalous inputs, training procedures that keep robustness when a model is updated, and pruning methods that preserve it. This line extends to reliability beyond attacks: detecting out-of-distribution inputs, learning continually without forgetting, and quantifying uncertainty.
 
 **Evaluation and benchmarks:**
 [NeurIPS 2022](https://doi.org/10.52202/068431-1676) (Indicators of Attack Failure) ·
@@ -36,23 +45,15 @@ Many robustness claims do not hold because the attack used to test the model sil
 [NeurIPS 2025](https://openreview.net/forum?id=uT0A1pjBqu) (TransferBench) ·
 [Pattern Recognition 2023](https://doi.org/10.1016/j.patcog.2022.109064) (ImageNet-Patch)
 
-**Defenses and reliable learning:**
+**Defenses and robust learning:**
 [TPAMI 2022](https://doi.org/10.1109/TPAMI.2021.3137564) (domain knowledge against adversarial attacks) ·
 [TPAMI 2025](https://doi.org/10.1109/TPAMI.2025.3573237) (robustness-congruent adversarial training) ·
-[Pattern Recognition 2025](https://doi.org/10.1016/j.patcog.2025.111788) (adversarial pruning) ·
-[IJCV 2026](https://doi.org/10.1007/s11263-026-03115-4) (out-of-distribution detection for continual learning)
+[Pattern Recognition 2025](https://doi.org/10.1016/j.patcog.2025.111788) (adversarial pruning)
 
-
-## Security of large language models and generative AI
-
-We study how the safety mechanisms of language models can be bypassed by acting on their internal representations, and how to protect the components released with them. Related work covers vision-language and audio-language models, and detectors of AI-generated images.
-
-**Selected papers:**
-[AAAI 2026](https://doi.org/10.1609/aaai.v40i39.40551) (multi-directional refusal suppression) ·
-[NeurIPS 2026](https://arxiv.org/abs/2605.21706) (latent-space attacks for refusal evasion) ·
-[ICLR 2027](https://openreview.net/forum?id=ubGoqn6MUd) (differentially private BPE tokenizers) ·
-[arXiv 2025](https://arxiv.org/abs/2510.08604) (LatentBreak) ·
-[CVIU 2027](https://doi.org/10.1016/j.cviu.2026.105002) (RAID)
+**Out-of-distribution detection and continual learning:**
+[IJCV 2026](https://doi.org/10.1007/s11263-026-03115-4) (out-of-distribution detection for continual learning) ·
+[Pattern Recognition 2026](https://doi.org/10.1016/j.patcog.2025.112441) (buffer-free class-incremental learning) ·
+[TMLR 2026](https://openreview.net/forum?id=KyzMlMtQX6) (PROACT, a defense against forgetting attacks)
 
 ## AI security in the real world
 
