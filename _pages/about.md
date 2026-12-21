@@ -48,8 +48,8 @@ For our recent research activities in that space, see: [https://www.saiferlab.ai
 **Top Scientists Ranking for Computer Science.** Dr. Biggio is in the [Top Scientists Ranking for Computer Science](https://research.com/u/battista-biggio)
 
  
-**Publications and Research Impact.** Dr. Biggio has published more than 100 papers in scientific journals and conferences, including top-tier conferences in machine learning (ICML, NeurIPS) and computer security (USENIX Sec., NDSS, IEEE Symp. S&P). 
-His H-index is 54 and his papers collected more than 22,000 citations (according to Google Scholar, Aug. 2026). 
+**Publications and Research Impact.** Dr. Biggio has published more than 160 papers in scientific journals and conferences, including top-tier conferences in machine learning (ICML, NeurIPS) and computer security (USENIX Sec., NDSS, IEEE Symp. S&P). 
+His H-index is 55 and his papers collected more than 24,000 citations (according to Google Scholar, Dec. 2026). 
 Please refer to his [Google Scholar profile page](https://scholar.google.it/citations?user=OoUIOYwAAAAJ&hl=en), or to his [Scopus profile page](https://www.scopus.com/authid/detail.uri?authorId=23090165100) for the full list of publications.
 
 **Professional Activities**<br> 
@@ -72,15 +72,13 @@ _Society Memberships_
 - 2007-present: Member of the Institute of Electrical and Electronics Engineers (IEEE)
 - 2007-present: Member of the IEEE Computer Society 
 
-_Organizer/Chair of Programme/Technical Committees, Conferences and Workshops (2020-2025)_
+_Organizer/Chair of Programme/Technical Committees, Conferences and Workshops (2023-2027)_
+- 2026, 2027: Area Chair Int'l Conf. Learning Representations (ICLR)
+- 2026: Area Chair 40th Conf. Neural Information Processing Systems (NeurIPS)
 - 2025: Area Chair 39th Conf. Neural Information Processing Systems (NeurIPS)
 - 2025: Area Chair 46th IEEE Symp. Security & Privacy (SP)
 - 2023, 2024: Area chair for NeurIPS.
 - 2023: Track chair for Adversarial Machine Learning, Int'l Conf. Machine Learning and Cybernetics (ICMLC), Adelaide, Australia.
-- 2022: Track chair for AI, Machine Learning for Pattern Analysis, ICPR, Montreal, Canada.
-- 2021: co-chair Joint IAPR Int'l Workshop S+SSPR, Padua, Italy.
-- 2020: Senior Program Chair, IJCAI-PRICAI, online event.
-- 2020: co-chair 3rd Deep Learning Security Workshop, San Francisco, California, USA.
 
 _Editorial Boards_
 - 2023-now: Associate Editor in Chief of Elsevier Pattern Recognition 
@@ -88,24 +86,3 @@ _Editorial Boards_
 - 2019-2020: Associate Editor of IEEE Computational Intelligence Magazine
 - 2017-2019: Associate Editor of IEEE Transactions on Neural Networks and Learning Systems
 - 2017-2018: Associate Editor of Int'l Journal of Machine Learning and Cybernetics
- 
-_Selected Programme/Technical Committee Memberships in Conferences and Workshops (2020-2025)_
-- 2025: Int'l Conference on Learning and Representations (ICLR)
-- 2025: Secure and Trustworthy Machine Learning (SaTML)
-- 2024: USENIX Security Symposium
-- 2023: USENIX Security Symposium
-- 2023: 28th European Symposium on Research in Computer Security (ESORICS)
-- 2022: 36th Conf. Neural Information Processing Systems (NeurIPS)
-- 2022: Int'l Conf. Machine Learning (ICML)
-- 2022: USENIX Security Symposium
-- 2022: ACM Conference on Computer and Communications Security (CCS)
-- 2022: 43rd IEEE Symp. Security & Privacy (SP)
-- 2021: IEEE Conf. Computer Vision and Pattern Recognition (CVPR)
-- 2021: 35th Conf. Neural Information Processing Systems (NeurIPS)
-- 2021: USENIX Security Symposium
-- 2021: Int'l Conf. Machine Learning (ICML)
-- 2021: Int'l Conf. Learning Representations (ICLR)
-- 2021: 42nd IEEE Symp. Security & Privacy (SP)
-- 2020: 41st IEEE Symp. Security & Privacy (SP)
-- 2020: 34th Conf. Neural Information Processing Systems (NeurIPS)
-
